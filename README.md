@@ -119,6 +119,20 @@ Expected output:
 
 **Note:** `docker compose down -v` deletes the persistent database volume and its stored data.
 
+## Project Screenshots
+
+### Running Docker Containers
+
+Both PHP-Apache and MySQL containers running successfully.
+
+![Running Containers](screenshots/docker-compose-ps.png)
+
+### Application Output
+
+Successful database connectivity between PHP and MySQL.
+
+![Application Output](screenshots/application-output.png)
+
 ## Key Learnings
 
 - Creating Docker images using Dockerfile.
